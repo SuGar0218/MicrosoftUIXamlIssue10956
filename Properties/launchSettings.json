@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TextBoxAcceptsReturnIssue (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "TextBoxAcceptsReturnIssue (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
